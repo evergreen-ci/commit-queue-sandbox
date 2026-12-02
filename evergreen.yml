@@ -315,6 +315,11 @@ tasks:
           binary: python3
           working_dir: src
           args: ["generate_test_results.py", "test_selection_output.json"]
+      - command: shell.exec
+        params:
+          script: |
+            echo "DEVPROD-45636: intentional merge queue failure (mq2-4)"
+            exit 1
   - name: test_empty_task_error
     #commands:
       #- command: shell.exec
