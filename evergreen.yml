@@ -301,6 +301,11 @@ tasks:
             echo "i am become checkrun"
   - name: test-selection-example
     commands:
+      - command: shell.exec
+        params:
+          script: |
+            echo "DEVPROD-45636: intentional merge queue failure (mq2-1)"
+            exit 1
       # Run the test_selection.get command to get the recommended list of tests.
       - command: test_selection.get
         params:
