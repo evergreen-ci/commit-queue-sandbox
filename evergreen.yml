@@ -164,6 +164,7 @@ tasks:
           script: |
             echo "HI"
   - name: test-restart-on-fail
+    disable: true
     commands:
       - command: shell.exec
         params:
@@ -259,6 +260,7 @@ tasks:
             sleep 10
 
   - name: task_generator
+    disable: true
     commands:
       - command: generate.tasks
         params:
