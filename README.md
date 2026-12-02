@@ -17,6 +17,7 @@ $ pytestme please
 DEVPROD-45636 mq2-3
 
 To get code coverage information, use the --cov flag
+DEVPROD-45636 mq2-4
 
 ```
 $ pip install -r requirements.txt
