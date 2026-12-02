@@ -89,7 +89,6 @@ buildvariants:
     display_tasks:
       - name: displayTask1
         execution_tasks:
-          - test-restart-on-fail
           - validate_commit_message
           - validate_commit_message2
     tasks:
