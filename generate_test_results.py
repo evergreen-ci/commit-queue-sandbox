@@ -33,9 +33,6 @@ def main():
     with open(output_file, "w") as file:
         json.dump(result_data, file, indent=4)
 
-    print("DEVPROD-45636: intentional failure (mq-5)")
-    sys.exit(1)
-
 
 if __name__ == "__main__":
     main()
