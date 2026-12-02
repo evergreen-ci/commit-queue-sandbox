@@ -6,7 +6,7 @@ Repository here to experiment with the commit queue or whatever else.
 ## Testing
 
 # Run tests with pytest.
-DEVPROD-45636 mq2-2
+DEVPROD-45636 mq3-1
 
 ```
 $ pip install -r requirements.txt
